@@ -196,18 +196,6 @@ This project was developed for academic demonstration. Electricity tariff calcul
 
 ---
 
-## 🎓 Project Information
-
-**Institution:** Amity University Kolkata
-
-**Training Programme:** Centre of Excellence for AI
-
-**Project Type:** Advanced Excel
-
-**Project Duration:** 4 Days
-
----
-
 ## 🏁 Conclusion
 
 The Electricity Bill & Energy Consumption Analyzer integrates data processing, statistical analysis, interactive visualisation, automated billing calculations and predictive analytics into a comprehensive Excel-based analytical platform.
