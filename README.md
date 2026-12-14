@@ -190,12 +190,6 @@ An interactive formula-based question-and-answer interface that allows users to 
 
 ---
 
-## 📝 Academic Note
-
-This project was developed for academic demonstration. Electricity tariff calculations are based on model assumptions, and the forecasting model uses illustrative monthly data.
-
----
-
 ## 🏁 Conclusion
 
 The Electricity Bill & Energy Consumption Analyzer integrates data processing, statistical analysis, interactive visualisation, automated billing calculations and predictive analytics into a comprehensive Excel-based analytical platform.
